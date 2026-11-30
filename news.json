@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-30T07:57:37.186Z",
+ "updated": "2026-11-30T16:23:24.088Z",
  "source": "Steam News API",
  "items": [
+  {
+   "id": "steam-1850460852999375",
+   "title": "Minor Update - 11-30-2026",
+   "ts": 1796052223000,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999375",
+   "blocks": [
+    [
+     "list",
+     [
+      "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+      "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
+      "Unstable Rift: The trailing team no longer gains resists"
+     ]
+    ]
+   ]
+  },
   {
    "id": "steam-1850460852997301",
    "title": "Minor Update - 11-29-2026",
