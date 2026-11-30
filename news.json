@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:38:29.816Z",
+ "updated": "2026-11-30T07:57:37.186Z",
  "source": "Steam News API",
  "items": [
   {
@@ -1092,30 +1092,6 @@
     [
      "p",
      "Solomon is available in-game now (just in time for National Chess Day)! We're halfway through our latest set of heroes, keep your votes coming to help determine who will be joining us next Tuesday at 2pm PDT. Have a great weekend!"
-    ]
-   ]
-  },
-  {
-   "id": "steam-1845383656397580",
-   "title": "Mind the Birds!",
-   "ts": 1791320394000,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656397580",
-   "blocks": [
-    [
-     "p",
-     "It was a close contest, but today we find New York's notorious pigeon lady leaving her favorite perch in Central Park and joining the fight on the city streets."
-    ],
-    [
-     "p",
-     "Tourists in the park might not think much of ol' Baba sitting on her bench - sipping tea and talking to her birds - but the locals have always suspected that something more brews below the surface. In the heat of battle, Baba throws out her Threadsap, a chaotic spool of yarn that steals the very spirit of her enemies, granting her greater power. While her legs might not be what they used to, her trusty bench comes to life with a creak of metal, allowing her to run, jump, and kick with impressive vigor. Parkgoers know it's best to stay on Baba's good side, as at tea time you might find yourself splashed with one of Baba's Brews (some of them much sweeter than others), and when tea time is over - The Birds come out to play... \"They think they know magic? Oh I'll show 'em some magic.\""
-    ],
-    [
-     "p",
-     "Baba and her pigeons are available now! We'll see you back here on Friday at 2pm PDT to introduce our next hero."
-    ],
-    [
-     "p",
-     "Additionally, the end date for our first Ranked season has been pushed back to Thursday November 5th, 2026 at 2pm PDT, with the next season starting immediately after."
     ]
    ]
   }
