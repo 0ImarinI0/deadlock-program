@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:23:24.088Z",
+ "updated": "2026-12-09T05:53:07.914Z",
  "source": "Steam News API",
  "items": [
   {
@@ -439,7 +439,7 @@
       "Venator: Ira Domini - Fixed getting stuck zoomed in when activating it while zoomed",
       "Venator: Ira Domini - Fixed the crosshair disappearing between shots when hero themed crosshairs are disabled",
       "Violet: Living Ink - Fixed Draw strokes causing the Mid-Boss to spawn underground",
-      "Violet: Living Ink - Fixed it's bullet damage having falloff",
+      "Violet: Living Ink - Fixed its bullet damage having falloff",
       "Violet: Living Ink - Melee troopers (allied and enemy) now swing at a drawing that blocks their path, takes 5 hits from a melee trooper to break it (~5.7s)",
       "Violet: Living Ink - Drawing is now cancelled if the stroke being drawn gets broken (previously it kept drawing invisible paint)",
       "Violet: Living Ink - T3 bullet damage increased from +30% to +45%",
@@ -461,7 +461,7 @@
       "Wraith: Card Trick - Fixed cards flying over knocked down heroes instead of hitting them (e.g. after a parry)",
       "Wraith: Full Auto - T3 spirit scaling reduced from +0.045 to +0.03",
       "Wraith: Telekinesis - The tooltip now shows which movement abilities it disables for each enemy hero",
-      "Yamato: Shadow Tranformation - Fixed issues casting your other abilities as the transformation ends",
+      "Yamato: Shadow Transformation - Fixed issues casting your other abilities as the transformation ends",
       "Yamato: Shadow Transformation - Fixed being able to waste stamina and an air dash while transforming"
      ]
     ]
