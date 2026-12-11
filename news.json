@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-09T05:53:07.914Z",
+ "updated": "2026-12-11T05:57:01.125Z",
  "source": "Steam News API",
  "items": [
+  {
+   "id": "steam-1851729137116116",
+   "title": "Holiday Greetings from NYC",
+   "ts": 1796934201000,
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116116",
+   "blocks": [
+    [
+     "p",
+     "Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're there take a spin on the always-popular Fairfax Plaza ice skating rink. Between matches, cozy up to the fireplace in the Hideout to stay warm."
+    ],
+    [
+     "p",
+     "HOLIDAY GIFTS FROM SANTA"
+    ],
+    [
+     "p",
+     "By winning matches during the event window, you'll earn progress towards three commemorative trinkets to display in your Hideout once the event has ended. But no peeking! Your gifts from Santa can't be opened until December 25th."
+    ],
+    [
+     "p",
+     "Hopefully you've been good this year, as Santa's gifts only come to those who wound up on the Nice List, and those who have been Naughty might find nothing but coal under their tree."
+    ],
+    [
+     "p",
+     "WAIT, HAS ANYONE SEEN THE BROKER?"
+    ],
+    [
+     "p",
+     "Walking down Broadway, we've noticed that The Broker's old booth has seen some festive updates, though no one's actually caught a glimpse of him yet... Word on the street is he might make another appearance in the days leading up to Christmas for some holiday fun, until the cops inevitably shut down his stall again."
+    ],
+    [
+     "p",
+     "This winter event is available in-game now, and will run from Thursday December 10th, 2026 to Tuesday January 12th, 2027. Happy Holidays!"
+    ]
+   ]
+  },
   {
    "id": "steam-1850460852999375",
    "title": "Minor Update - 11-30-2026",
@@ -1092,22 +1128,6 @@
     [
      "p",
      "Take flight with Deadman Danny, available in-game now! With only two hero releases remaining, keep your votes coming to help determine who will be joining us on Friday October 16th at 2pm PDT."
-    ]
-   ]
-  },
-  {
-   "id": "steam-1846018067934643",
-   "title": "Make Your Move.",
-   "ts": 1791579604000,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067934643",
-   "blocks": [
-    [
-     "p",
-     "Solomon remains calm and collected when facing a new challenger, so when the Patrons come calling, he approaches the city as if it's one giant chessboard. With Setup Bishop he advances, planting his loyal damage dealers ahead of him and sliding them across the streets with ease. Kingside Knight comes into play when it's time for defense, granting protection to allies and making tactical retreats when needed. Rook Battery  charges forward with great force, stalling enemies in their tracks. And with his final move, Develop Queen, he locks down his enemies in an ultimate checkmate. - \"There's a lot you can learn from losing to a master.\""
-    ],
-    [
-     "p",
-     "Solomon is available in-game now (just in time for National Chess Day)! We're halfway through our latest set of heroes, keep your votes coming to help determine who will be joining us next Tuesday at 2pm PDT. Have a great weekend!"
     ]
    ]
   }
