@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:27:37.008Z",
+ "updated": "2026-12-24T18:52:55.955Z",
  "source": "Steam News API",
  "items": [
   {
@@ -1184,22 +1184,6 @@
       "Deadman Danny: Rocket Jumping - Self damage from 6.5% max HP to 5% and is now spirit damage",
       "Deadman Danny: Close The Deal - Bonus damage to under half health targets increased from +50% to +75%"
      ]
-    ]
-   ]
-  },
-  {
-   "id": "steam-1846018067945303",
-   "title": "Fairfax Industries Employee Spotlight",
-   "ts": 1791925195000,
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067945303",
-   "blocks": [
-    [
-     "p",
-     "Today, Fairfax Industries is proud to introduce their most valuable salesman: Deadman Danny. Wielding a rocket launcher and flying high above the streets of New York (courtesy of the Chimera Mk1 - the latest and greatest in self-adhered aviation technology), Danny rains his Strix Salvo missiles down upon foes, marking them for future attacks. Jettison Fuel is a handy trick that both expels heat from the Chimera System, while also dousing nearby enemies in the warm embrace of a fiery inferno. Yet his most impressive tactic has always been his ability to Close the Deal, wowing prospective customers with an explosive hands-on demonstration of all that Fairfax has to offer. - \"At Fairfax Industries we say \"All's Fair\", but that's not true! Because with the Fairfax Chimera Mark 1, you have the advantage.\""
-    ],
-    [
-     "p",
-     "Take flight with Deadman Danny, available in-game now! With only two hero releases remaining, keep your votes coming to help determine who will be joining us on Friday October 16th at 2pm PDT."
     ]
    ]
   }
